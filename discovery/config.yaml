@@ -1,0 +1,9 @@
+mqtt:
+  host: 127.0.0.1
+  port: 1883
+
+devices:
+  - type: qingping_air_monitor_2
+    name: Office Room Air
+    mac: 582D3471B73F
+

@@ -1,0 +1,21 @@
+.env
+__pycache__/
+*.pyc
+
+mosquitto/config/passwordfile
+mosquitto/data/
+mosquitto/log/
+
+# Home Assistant runtime
+config/.storage/
+config/.cache/
+config/.cloud/
+config/home-assistant_v2.db*
+config/deps/
+config/tts/
+config/.ha_run.lock
+config/home-assistant.log*
+config/tesla_fleet.key
+config/secrets.yaml
+
+*.log*
